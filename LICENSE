@@ -1,0 +1,67 @@
+SMART LOOT SORT PROPRIETARY LICENSE
+All Rights Reserved
+
+Copyright (c) 2026-2027 Sbob (Smart Loot Sort)
+
+This license applies to the Smart Loot Sort project and to all of its contents,
+including but not limited to source code, compiled bytecode, mod JAR files,
+binary builds, textures, icons, language files, JSON presets, configuration
+files, documentation (including README.md) and any other associated files,
+unless a file explicitly states otherwise.
+
+The NeoForged MDK template files are covered separately by TEMPLATE_LICENSE.txt
+(MIT License, Copyright (c) 2023 NeoForged project). To the extent that any
+template file is included in this project, TEMPLATE_LICENSE.txt applies only to
+that template file and does not grant any rights to the Smart Loot Sort project
+as a whole.
+
+1. NO COPYING OR REDISTRIBUTION
+
+You are strictly prohibited from copying, duplicating, mirroring, cloning,
+forking, republishing, redistributing, uploading, sharing, sublicensing,
+renting, leasing, selling, reselling, or otherwise making available the Smart
+Loot Sort project, its source code, its compiled JAR files, or any portion or
+derivative of them, in any form and by any means, without the prior written
+permission of the copyright holder.
+
+Without limiting the foregoing, you may NOT:
+  a) copy or upload the source code or any part of it to any code hosting
+     service, repository, website, forum, cloud storage, or file-sharing
+     service;
+  b) copy, repackage, reupload, redistribute, or include the mod JAR or any
+     modified build in any modpack, launcher, server, website, or distribution
+     platform, whether commercial or non-commercial, without prior written
+     permission;
+  c) modify, adapt, translate, decompile, disassemble, reverse engineer, or
+     create derivative works based on the project, except to the extent that
+     applicable law expressly permits it;
+  d) extract, reuse, or copy any code, assets, presets, configuration files, or
+     other content from the project for use in another project or product;
+  e) remove, alter, or obscure this license, copyright notices, or authorship
+     information.
+
+2. PERMITTED USE
+
+Subject to the restrictions above, you may download and use the compiled mod JAR
+for your own personal, non-commercial gameplay on your own Minecraft client,
+provided that you do not redistribute the JAR or any part of the project. Any
+other use requires the prior written permission of the copyright holder.
+
+3. NO WARRANTY
+
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. IN NO EVENT
+SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE PROJECT OR THE USE OR OTHER DEALINGS IN THE
+PROJECT.
+
+4. ENFORCEMENT
+
+Any unauthorized copying, distribution, or creation of derivative works is a
+violation of this license and of applicable copyright law. The copyright holder
+reserves all rights not expressly granted in this license.
+
+Licensing inquiries: contact the author (Sbob) before any use not explicitly
+permitted above.
